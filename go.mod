@@ -5,8 +5,8 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	github.com/moov-io/ach v1.72.1
-	github.com/moovfinancial/moov-go v0.58.0
+	github.com/moov-io/ach v1.72.2
+	github.com/moovfinancial/moov-go v0.59.0
 	github.com/stretchr/testify v1.12.1
 )
 
