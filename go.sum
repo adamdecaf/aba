@@ -74,6 +74,8 @@ github.com/moov-io/ach v1.72.0 h1:+hO3OraQUjgk+ihxAT6SNGMvAl/Ls33KYRUwQAbKB58=
 github.com/moov-io/ach v1.72.0/go.mod h1:wzJKwcnkYm9fBdB40eHPeTF5Vdv9pZaxaslSYJFzRZA=
 github.com/moov-io/ach v1.72.1 h1:d3AbYB6JMMBTB7yUSnJV5AJu/7QGS6M1R1Wb4f3Y7UM=
 github.com/moov-io/ach v1.72.1/go.mod h1:oWhm5+HCNqtmjv7YTi8pN5v2LyIFyxaqaSb5t9VgjEE=
+github.com/moov-io/ach v1.72.2 h1:bn0c2x5Bna28k47DVACAndS2IaLLjA6c5JKbJzON9zc=
+github.com/moov-io/ach v1.72.2/go.mod h1:oWhm5+HCNqtmjv7YTi8pN5v2LyIFyxaqaSb5t9VgjEE=
 github.com/moov-io/base v0.61.0 h1:CAAWAewgq0zCESnKUne/1YGtYfvxYxr7vLUKa21hOVk=
 github.com/moov-io/base v0.61.0/go.mod h1:ARSrOTripCz/nWDFUhSU8mRhySB3oEwqdhv/DanHzTA=
 github.com/moov-io/base v0.61.3 h1:c0Hvy497geIXbCA915YC6P7XxC4iKu7qdSBU2mcOGKA=
@@ -168,6 +170,8 @@ github.com/moovfinancial/moov-go v0.57.1 h1:mN5jWWS+bXpp2UI7WLpQ44qfQ6ila+v95uOK
 github.com/moovfinancial/moov-go v0.57.1/go.mod h1:nXa6y3eLpOlMhzbo7Z2VoxtaZt0PGdfkM1IYKmLXMvk=
 github.com/moovfinancial/moov-go v0.58.0 h1:tBbKglHu8Sla6M3YpRkBzaZKE2Uy00CrORFioHxCAGg=
 github.com/moovfinancial/moov-go v0.58.0/go.mod h1:nXa6y3eLpOlMhzbo7Z2VoxtaZt0PGdfkM1IYKmLXMvk=
+github.com/moovfinancial/moov-go v0.59.0 h1:g0IMmYim6s+QlTlgmMFOTfBCxStQT5n60s3I4WUlMbA=
+github.com/moovfinancial/moov-go v0.59.0/go.mod h1:D6C3P0d1x+Y7RrtGJzqHtFItiB164Y0c2yjbiXQdXYI=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRIccs7FGNTlIRMkT8wgtp5eCXdBlqhYGL6U=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/rickar/cal/v2 v2.1.27 h1:4vFfbXI9dB1Rb/mHH51xYx36ILWk0Wu8VY0bMnoTMpw=
